@@ -4,7 +4,7 @@ A modern and responsive Recipy app built using **Vite**, **React**, and **Tailwi
 
 ## Live Demo
 
-**Deploying Soon...**
+[Click here to view it live](https://nacs-recipy.netlify.app/) 
 
 ## Tech Stack
 
@@ -15,7 +15,7 @@ A modern and responsive Recipy app built using **Vite**, **React**, and **Tailwi
 ## Installation (Run Locally)
 
 ```bash
-git clone **Add Link Here Soon...**
+git clone https://github.com/nachiket311/Recipy.git
 cd Recipy
 npm install
 npm run dev
